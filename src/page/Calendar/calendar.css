@@ -1,0 +1,7 @@
+/* FullCalendar overrides handled via MUI sx prop in Calendar.jsx */
+.fc-view-harness {
+  min-height: 420px;
+}
+.fc-daygrid-day-frame {
+  min-height: 80px;
+}
