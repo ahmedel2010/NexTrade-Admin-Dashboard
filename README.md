@@ -26,11 +26,11 @@
 A comprehensive overview of key performance indicators and fulfillment breakdowns.
 ![Dashboard Overview](./src/assets/Screenshot%202026-04-06%20002312.png)
 
-### 2. Inventory & Product Management
+### 2.Product Management
 Track stock levels, SKUs, and sales performance with interactive bar charts.
 ![Product Management](./src/assets/Screenshot%202026-04-06%20002327.png)
 
-### 3. Revenue Trends & Forecasting
+### 3.Orders
 Visualize monthly growth and compare actual revenue against set targets.
 ![orders](./src/assets/Screenshot%202026-04-06%20002338.png)
 
